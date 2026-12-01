@@ -74,7 +74,7 @@ packages:
 - name: mr-karan/doggo@v1.4.2
 - name: nektos/act@v0.2.99
 - name: neovim/neovim@v0.12.6
-- name: nodejs/node@v24.22.3
+- name: nodejs/node@v24.23.0
 - name: okteto/okteto@3.25.0
 - name: openai/codex@rust-v0.172.0
 - name: opentofu/opentofu@v1.13.11
