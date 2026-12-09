@@ -24,11 +24,11 @@ Only the following tool and model combinations are allowed:
 | Coding agent | Model specification | Invocation and constraints |
 | --- | --- | --- |
 | agy | No model specified (runtime default) | Omit `--model`. Set permissions and sandbox mode explicitly. |
-| OpenCode | `opencode-go/deepseek-v4.1-flash` | Pass `--model opencode-go/deepseek-v4.1-flash` explicitly. |
-| OpenCode | `opencode-go/muse-spark-1.3-contributor` | Pass `--model opencode-go/muse-spark-1.3-contributor` explicitly. |
+| OpenCode | `opencode-go/deepseek-v4.1-flash` | Launch via `opencode mini --model opencode-go/deepseek-v4.1-flash`. |
+| OpenCode | `local-proxy/strata/qwen4-35b-a3b-gsq-rco-iq3_xxs` | Local LLM. Launch via `opencode mini --model local-proxy/strata/qwen4-35b-a3b-gsq-rco-iq3_xxs`. |
 
 ## Model policy and invocation rules
 
 - **agy**: Omit `--model` to use the runtime default model. Do not pass an explicit model.
-- **OpenCode**: Always explicitly specify one of the permitted models ia `--model <model>`. Do not omit `--model` and do not select any unlisted model.
+- **OpenCode**: Always launch via `opencode mini` and explicitly specify one of the permitted models via `--model <model>`. Do not omit `--model` and do not select any unlisted model.
 - **Strict enforcement**: Only use the combinations listed above. Do not run model discovery or switch to unlisted models unless explicitly instructed by the user.
