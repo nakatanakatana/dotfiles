@@ -80,7 +80,7 @@ packages:
 - name: opentofu/opentofu@v1.13.11
 - name: oven-sh/bun@bun-v1.4.5
 - name: peco/peco@v0.6.0
-- name: pnpm/pnpm@v12.28.0
+- name: pnpm/pnpm@v12.29.0
 - name: sqldef/sqldef/sqlite3def@v3.11.31
 - name: superradcompany/microsandbox@v0.8.4
 - name: suzuki-shunsuke/pinact@v5.0.2
