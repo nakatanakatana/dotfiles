@@ -76,7 +76,7 @@ packages:
 - name: neovim/neovim@v0.13.0
 - name: nodejs/node@v24.24.0
 - name: okteto/okteto@3.26.0
-- name: openai/codex@rust-v0.175.0
+- name: openai/codex@rust-v0.177.0
 - name: opentofu/opentofu@v1.13.11
 - name: oven-sh/bun@bun-v1.4.5
 - name: peco/peco@v0.6.0
