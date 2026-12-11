@@ -82,7 +82,7 @@ packages:
 - name: peco/peco@v0.6.0
 - name: pnpm/pnpm@v12.29.0
 - name: sqldef/sqldef/sqlite3def@v3.11.31
-- name: superradcompany/microsandbox@v0.8.4
+- name: superradcompany/microsandbox@v0.8.5
 - name: suzuki-shunsuke/pinact@v5.0.2
 - name: tak848/ccgate@v0.11.1
 - name: tellerops/teller@v2.0.7
