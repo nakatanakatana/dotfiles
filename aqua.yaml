@@ -15,7 +15,7 @@ packages:
 - name: GoogleCloudPlatform/cloud-sql-proxy@v2.28.4
 - name: RasKrebs/sonar@v0.10.1
 - name: anomalyco/opencode@v2.6.7
-- name: anthropics/claude-code@v2.1.357
+- name: anthropics/claude-code@v2.1.358
 - name: aquasecurity/trivy@v0.77.0
 - name: ariga/atlas@v1.4.0
 - name: arl/gitmux@v0.11.5
